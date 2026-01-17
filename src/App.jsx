@@ -11,14 +11,19 @@ function App() {
   const [loading, setLoading] = useState(true)
 
   const getData = async () => {
-    setLoading(true)
+    try {
+      setLoading(true)
 
-    const res = await axios.get(
-      `https://picsum.photos/v2/list?page=${index}&limit=40`
-    )
+      const res = await axios.get(
+        `https://picsum.photos/v2/list?page=${index}&limit=40`
+      )
 
-    setUserData(res.data)
-    setLoading(false)
+      setUserData(res.data)
+    } catch (error) {
+      console.error("API Error:", error)
+    } finally {
+      setLoading(false)
+    }
   }
 
   useEffect(() => {
@@ -29,7 +34,7 @@ function App() {
     <div className="app-container p-6">
 
       <h1 className="app-title">
-        ✨ Snapgrid-gallery
+        ✨ SnapGrid Gallery
       </h1>
 
       <div className="flex flex-wrap justify-center gap-8">
