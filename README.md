@@ -1,16 +1,160 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<div align="center">
 
-Currently, two official plugins are available:
+# 📸 Axios React Gallery  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✨ *A modern image gallery built with React, Axios & Tailwind CSS*  
 
-## React Compiler
+![React](https://img.shields.io/badge/React-18-blue?logo=react)
+![Vite](https://img.shields.io/badge/Vite-7-purple?logo=vite)
+![Tailwind](https://img.shields.io/badge/TailwindCSS-4-38bdf8?logo=tailwindcss)
+![Axios](https://img.shields.io/badge/Axios-API-5a29e4)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<br/>
 
-## Expanding the ESLint configuration
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=650&lines=React+Image+Gallery;Axios+API+Integration;Skeleton+Loading+Animation;Premium+UI+Design;Deployed+on+Vercel" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/vikas0905/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/vikaskumar098" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## 🚀 Live Demo
+
+👉 **https://axios-react-gallery.vercel.app**
+
+---
+
+## ✨ Features
+
+- ✅ Axios API integration  
+- ✅ Dynamic image gallery  
+- ✅ Skeleton loading animation  
+- ✅ Pagination (Next / Previous)  
+- ✅ Tailwind CSS + custom CSS  
+- ✅ Fully responsive UI  
+- ✅ Premium glassmorphism design  
+- ✅ Deployed on Vercel  
+
+---
+
+## 🧠 Tech Stack
+
+| Technology | Description |
+|----------|-----------|
+| ⚛️ React | Frontend library |
+| ⚡ Vite | Build tool |
+| 🌈 Tailwind CSS | Styling |
+| 🔗 Axios | API handling |
+| ☁️ Vercel | Deployment |
+
+---
+
+## 📂 Folder Structure
+
+```
+
+src
+│
+├── components
+│   ├── Card.jsx
+│   └── Skeleton.jsx
+│
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+
+```
+
+---
+
+## 🔌 API Used
+
+```
+
+[https://picsum.photos/v2/list](https://picsum.photos/v2/list)
+
+````
+
+---
+
+## 🛠️ Installation & Setup
+
+```bash
+git clone https://github.com/vikaskumar098/axios-react-gallery.git
+````
+
+```bash
+cd axios-react-gallery
+```
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+---
+
+## 📦 Production Build
+
+```bash
+npm run build
+```
+
+---
+
+## 👨‍💻 Author
+
+### **Vikas Kumar**
+
+🚀 Frontend Developer | MERN Stack Learner
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/vikas0905/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Vikas%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/vikaskumar098" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-@vikaskumar098-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## ⭐ Support
+
+If you like this project:
+
+⭐ Star the repository
+🍴 Fork it
+📤 Share with others
+
+---
+
+## 🏁 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+<div align="center">
+
+### 💙 Thanks for visiting — Happy Coding! 🚀
+
+</div>
